@@ -30,11 +30,7 @@
 * 29 - Permitir criação de grupos de ação. 
 * 30 - Permitir compra de ação fracionado/lote automaticamente
 
-# 6. Pesquisa de Ações
-* 29 - Permitir criação de grupos de ação. 
-* 30 - Permitir compra de ação fracionado/lote automaticamente
-
-# 7. Ordens de Venda
+# 6. Ordens de Venda
 * 17 - Permitir envio de OV
 * 18 - Cancelar OV
 * 19 - Modificar OV
