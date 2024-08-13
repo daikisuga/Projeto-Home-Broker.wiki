@@ -22,6 +22,10 @@
 * 15- Visualizar OC relacionadas a ação selecionada
 * 16- Permitir envio de OC com gatilho
 
+# 5. Pesquisa de Ações
+* 29- Permitir criação de grupos de ação. 
+* 30- Permitir compra de ação fracionado/lote automaticamente
+
 # 7. Ordens de Venda
 * 17 - Permitir envio de OV
 * 18 - Cancelar OV
@@ -34,3 +38,4 @@
 * 25- Permitir envio de OV com gatilho
 * 27- Permitir OC/OV através da tela de carteira do cliente 
 * 31- Permitir Venda de ação fracionado/lote automaticamente
+
