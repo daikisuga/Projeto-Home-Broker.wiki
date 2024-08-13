@@ -1,6 +1,14 @@
 # 1. Cadastro
+- 1:
+* Nome completo;
+* CPF
+* E-mail
+* Senha
+* Celular
 
 # 2. Login
+* Nome/CPF/E-mail
+* Senha
 
 # 3. Ordens de compra (OC)
 
