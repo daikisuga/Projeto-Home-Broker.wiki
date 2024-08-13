@@ -1,6 +1,7 @@
 * REQUISITOS
 
 # 1. Cadastro:
+* 1 - Cadastro do usuário
 * 4 - Liberação de cadastro após conferência do documentação
 * 45 - enviar alerta por SMS ou e-mail qdo acesso for bloqueado por excesso de tentativas
 
