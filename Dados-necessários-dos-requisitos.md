@@ -1,5 +1,5 @@
 # 1. Cadastro
-- 1:
+1:
 * Nome completo;
 * CPF
 * E-mail
