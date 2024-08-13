@@ -43,3 +43,18 @@
 * 27 - Permitir OC/OV através da tela de carteira do cliente 
 * 31 - Permitir Venda de ação fracionado/lote automaticamente
 
+# 7. Conveniencia
+* 32- Emitir aviso caso cliente esteja negociando no mercado fracionário
+* 33- Visualizar "Extrato" das ações com todos os negócios realizados com ela em um determinado período
+* 34- Cotação da açoes em carteira
+* 35- Permitir personalização da visualização de cotações
+* 36- Incluir botão de "negócio rápido" para ações em carteira
+* 37- Exibir maiores altas e maiores baixas
+* 38- Incluir botão de "negócio rápido" para ações com maior alta ou maior baixa
+* 39- Desenvolver "sugestões" de compra e venda personalizada
+* 40- Configurar Alertas de cotação por e-mail ou SMS
+* 41- criar "guia do iniciante" para novos usuários 
+* 42- Simular opção de negócios (compra/venda) 
+
+
+
