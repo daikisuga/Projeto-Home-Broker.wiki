@@ -1,20 +1,28 @@
 # 1. Cadastro
-1:
-* Nome completo;
+
+* Nome completo
 * CPF
 * E-mail
 * Senha
-* Celular
+* Número de celular
 
 # 2. Login
 * Nome/CPF/E-mail
 * Senha
 
 # 3. Ordens de compra (OC)
+* Código da ação
+* Tipo de ação
+* Valor da compra
+* Data hora da compra
 
 # 4. Carteira de ação
 
 # 5. Pesquisa de ações
+* Tipo de ação
+* Valor da ação
+* Data da listagem da ação
+* Taxa de risco da ação
 
 # 6. Ordens de venda (OV)
 
