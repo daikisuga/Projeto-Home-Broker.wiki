@@ -22,7 +22,7 @@
 * 15- Visualizar OC relacionadas a ação selecionada
 * 16- Permitir envio de OC com gatilho
 
-#7. Ordens de Venda
+# 7. Ordens de Venda
 * 17 - Permitir envio de OV
 * 18 - Cancelar OV
 * 19 - Modificar OV
