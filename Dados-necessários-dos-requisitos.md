@@ -1,13 +1,13 @@
-# Cadastro
+# 1. Cadastro
 
-# Login
+# 2. Login
 
-# Ordens de compra (OC)
+# 3. Ordens de compra (OC)
 
-# Carteira de ação
+# 4. Carteira de ação
 
-# Pesquisa de ações
+# 5. Pesquisa de ações
 
-# Ordens de venda (OV)
+# 6. Ordens de venda (OV)
 
-# Conveniência
+# 7. Conveniência
