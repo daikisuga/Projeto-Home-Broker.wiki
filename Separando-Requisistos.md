@@ -22,6 +22,10 @@
 * 15- Visualizar OC relacionadas a ação selecionada
 * 16- Permitir envio de OC com gatilho
 
+# 4. Carteira de Ações
+* 43- Apresentar gráfico intraday e histórico da ação 
+* 44- apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo 
+
 # 5. Pesquisa de Ações
 * 29- Permitir criação de grupos de ação. 
 * 30- Permitir compra de ação fracionado/lote automaticamente
