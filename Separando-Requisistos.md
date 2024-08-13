@@ -27,10 +27,10 @@
 * 18 - Cancelar OV
 * 19 - Modificar OV
 * 20 - Consultar Status de OV
-* 31- Permitir Venda de ação fracionado/lote automaticamente
 * 21- Permitir OV por quantidade de ações ou por Valor financeiro
 * 22 - Consultar histórico de OV  
 * 23- Permitir OV a mercado 
 * 24- Visualizar OV relacionadas a ação selecionada 
 * 25- Permitir envio de OV com gatilho
 * 27- Permitir OC/OV através da tela de carteira do cliente 
+* 31- Permitir Venda de ação fracionado/lote automaticamente
