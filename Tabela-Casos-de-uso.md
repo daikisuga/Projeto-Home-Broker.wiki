@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/c62b5f70-3f50-4c36-a933-e5b2833b798d)
+
 |  Caso de uso |  Descrição | Código |
 |---|---|---|
 |  UC_01 | Cadastrar  |  1, 4, 45 |  
