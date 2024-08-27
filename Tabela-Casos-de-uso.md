@@ -1,11 +1,12 @@
-|  Caso de uso |  Descrição | Requisitos func. |
+|  Caso de uso |  Descrição | Código |
 |---|---|---|
-|  UC_01 | Cadastrar  |   |  
-|  UC_02  | Logar  |   |   
-|  UC_03 | Modificar cadastro  |   |   
-|  UC_04  |  Fazer ordem de compra e venda |   |  
-|  UC_05 | Cancelar ordem de compra e venda  |   |   
-| UC_06  | Modificar ordem de compra e venda  |   |   
-| UC_07  |  Consultar ordem de compra e venda |   |  
-| UC_08  | Apresentar carteira de ações  |   |   
-| UC_09  | Simular compra e venda  |   |   
+|  UC_01 | Cadastrar  |  1, 4, 45 |  
+|  UC_02  | Logar  | 2, 3, 5, 46  |   
+|  UC_03 | Modificar cadastro  | 6, 7, 40  |   
+|  UC_04  |  Fazer ordem de compra e venda |  8, 12, 14*, 16, 17, 21, 23*, 25, 27, 31, 32 |  
+|  UC_05 | Cancelar ordem de compra e venda  |  9, 18  |   
+| UC_06  | Modificar ordem de compra e venda  |  10, 19 |   
+| UC_07  |  Consultar ordem de compra e venda | 11, 13, 15, 20, 22,  24|  
+| UC_08  | Apresentar carteira de ações  | 43, 44, 29, 30, 33, 34 , 35*, 36 |   
+|UC_09 | Visualizar ações| 37, 38, 39 |
+| UC_10  | Simular compra e venda  | 41, 42  |   
