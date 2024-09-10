@@ -22,7 +22,7 @@
 * Tipo de ação
 * Valor da ação
 * Data da listagem da ação
-* Taxa de risco da ação
+* Taxa de risco da ação (Volatilidade)
 
 # 6. Ordens de venda (OV)
 
