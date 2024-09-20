@@ -1,9 +1,11 @@
 # UC_01: Cadastrar
 ![cadastro drawio](https://github.com/user-attachments/assets/ab83d2c3-1b97-4c99-97e1-6857030f7c81)
+
 # UC_02: Logar
 
 # UC_03: Modificar cadastro
-![modificacadastro drawio](https://github.com/user-attachments/assets/703dfe24-bc9c-41ba-b4ed-c85ac4c0569f)
+![modificacadastro drawio (1)](https://github.com/user-attachments/assets/bcd2ffac-4a3f-4626-9c81-805d294b734a)
+
 # UC_04: Fazer ordem de compra e venda
 
 # UC_05: Cancelar ordem de compra e venda
