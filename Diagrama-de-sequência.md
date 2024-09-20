@@ -2,9 +2,11 @@
 ![cadastro drawio](https://github.com/user-attachments/assets/ab83d2c3-1b97-4c99-97e1-6857030f7c81)
 
 # UC_02: Logar
+![Login](https://github.com/user-attachments/assets/b630afbe-43ca-4be4-a52f-2974ee96e08e)
 
 # UC_03: Modificar cadastro
-![modificacadastro drawio (1)](https://github.com/user-attachments/assets/bcd2ffac-4a3f-4626-9c81-805d294b734a)
+![modificacadastro drawio (1)](
+https://github.com/user-attachments/assets/bcd2ffac-4a3f-4626-9c81-805d294b734a)
 
 # UC_04: Fazer ordem de compra e venda
 
