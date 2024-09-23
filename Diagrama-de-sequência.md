@@ -19,5 +19,6 @@ https://github.com/user-attachments/assets/bcd2ffac-4a3f-4626-9c81-805d294b734a)
 # UC_08: Apresentar carteira de ações
 
 # UC_09: Visualizar ações
+![caso4 drawio](https://github.com/user-attachments/assets/a9174df8-3bfd-4389-8d25-b1f95a214aa7)
 
 # UC_10: Simular compra e venda
