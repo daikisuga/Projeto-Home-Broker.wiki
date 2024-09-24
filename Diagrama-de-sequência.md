@@ -16,6 +16,7 @@
 # UC_07: Consultar ordem de compra e venda
 
 # UC_08: Apresentar carteira de ações
+![CarteiraDeAções](https://github.com/user-attachments/assets/91ac0450-2b46-46be-89df-6b4466f46c3b)
 
 # UC_09: Visualizar ações
 ![caso4 drawio](https://github.com/user-attachments/assets/a9174df8-3bfd-4389-8d25-b1f95a214aa7)
