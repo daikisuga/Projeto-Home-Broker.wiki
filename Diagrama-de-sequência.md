@@ -21,3 +21,4 @@
 ![caso4 drawio](https://github.com/user-attachments/assets/a9174df8-3bfd-4389-8d25-b1f95a214aa7)
 
 # UC_10: Simular compra e venda
+![caso10 drawio](https://github.com/user-attachments/assets/89b35c09-4796-4aff-888e-01e6e8c0a4a6)
