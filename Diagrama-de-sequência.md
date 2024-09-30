@@ -16,6 +16,7 @@
 # UC_06: Modificar ordem de compra e venda
 
 # UC_07: Consultar ordem de compra e venda
+![image](https://github.com/user-attachments/assets/185e3617-b35f-45cf-8bdd-f590338a569b)
 
 # UC_08: Apresentar carteira de ações
 ![CarteiraDeAções](https://github.com/user-attachments/assets/91ac0450-2b46-46be-89df-6b4466f46c3b)
