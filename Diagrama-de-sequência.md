@@ -8,7 +8,8 @@
 ![caso3 drawio](https://github.com/user-attachments/assets/283b96f0-902d-4ca1-9859-047dbe5ee0fe)
 
 # UC_04: Fazer ordem de compra e venda
-![OrdemCompraVenda](https://github.com/user-attachments/assets/6ae2de89-352c-44da-810c-8444ee186afd)
+![OrdemVendaCopra drawio](https://github.com/user-attachments/assets/03cf4555-c50e-4559-b9a7-5ecd9b533625)
+
 
 # UC_05: Cancelar ordem de compra e venda
 
