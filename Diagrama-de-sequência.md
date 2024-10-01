@@ -15,6 +15,8 @@
 ![image](https://github.com/user-attachments/assets/63ac2771-4fd5-4f5f-8e92-d1b637a5bffe)
 
 # UC_06: Modificar ordem de compra e venda
+![ModificarOrdem drawio](https://github.com/user-attachments/assets/6c092033-a087-434c-85d3-0c97c793874b)
+
 
 # UC_07: Consultar ordem de compra e venda
 ![image](https://github.com/user-attachments/assets/185e3617-b35f-45cf-8bdd-f590338a569b)
