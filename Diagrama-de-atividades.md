@@ -6,6 +6,7 @@
 # Caso 3  
 
 # Caso 4  
+![diagrama_atividadeuc4 drawio](https://github.com/user-attachments/assets/52fbe2be-c994-4730-8cab-c2f256100043)
 
 # Caso 5  
 
