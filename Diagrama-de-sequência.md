@@ -5,7 +5,7 @@
 ![Login](https://github.com/user-attachments/assets/b630afbe-43ca-4be4-a52f-2974ee96e08e)
 
 # UC_03: Modificar cadastro
-![caso3 drawio](https://github.com/user-attachments/assets/283b96f0-902d-4ca1-9859-047dbe5ee0fe)
+![image](https://github.com/user-attachments/assets/fae8c5a9-597d-411f-948d-8fe13b5bf3f2)
 
 # UC_04: Fazer ordem de compra e venda
 ![OrdemVendaCopra drawio](https://github.com/user-attachments/assets/03cf4555-c50e-4559-b9a7-5ecd9b533625)
