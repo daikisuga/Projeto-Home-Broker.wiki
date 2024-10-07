@@ -7,7 +7,7 @@
 ![image](https://github.com/user-attachments/assets/40c0a013-2cad-44b5-9536-307cf31b938a)
 
 # Caso 4  
-![diagrama_atividadeuc4 drawio](https://github.com/user-attachments/assets/52fbe2be-c994-4730-8cab-c2f256100043)
+![diagrama_atividade drawio](https://github.com/user-attachments/assets/9a90081d-eae8-4c9e-8a99-70786db0fd97)
 
 # Caso 5  
 
