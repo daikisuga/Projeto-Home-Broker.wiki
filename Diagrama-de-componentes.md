@@ -1,0 +1,7 @@
+# Visualização
+
+# Simulação
+
+# Transações
+
+# Identificação
