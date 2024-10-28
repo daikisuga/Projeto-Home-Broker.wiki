@@ -1,7 +1,1 @@
-# Visualização
-
-# Simulação
-
-# Transações
-
-# Identificação
+[CC6522 - Aula 07 - Diagrama de Componentes e Implantação (1).pdf](https://github.com/user-attachments/files/17548308/CC6522.-.Aula.07.-.Diagrama.de.Componentes.e.Implantacao.1.pdf)
