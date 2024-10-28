@@ -1,1 +1,1 @@
-[CC6522 - Aula 07 - Diagrama de Componentes e Implantação (1).pdf](https://github.com/user-attachments/files/17548308/CC6522.-.Aula.07.-.Diagrama.de.Componentes.e.Implantacao.1.pdf)
+![Diagrama sem nome drawio (2)](https://github.com/user-attachments/assets/6008f60d-b802-4dca-b1b1-a621cd378929)
